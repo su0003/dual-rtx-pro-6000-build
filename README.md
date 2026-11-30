@@ -12,7 +12,7 @@
   </tr>
   <tr>
     <td>Case</td>
-    <td>Autonomous Computer 2 DIY Kit</td>
+    <td>Autonomous Computer 2 DIY kit: Case and PCIe 5.0 risers</td>
   </tr>
   <tr>
     <td>GPUs</td>
@@ -92,7 +92,7 @@ I started with the [Autonomous Computer 2 DIY kit](https://www.autonomous.ai/com
 </tr>
 </table>
 
-**The biggest improvement came from flipping the front GPU.** Originally, both cards exhausted air toward the rear of the case. Even with the separator installed, exhaust from the front card left the rear card running up to 10 °C hotter. Since the flip, the two run at nearly the same temperature.
+**The biggest improvement came from flipping the front GPU.** Originally, both cards exhausted air toward the rear of the case. Even with the separator installed, exhaust from the front card left the rear card running up to 10 °C hotter. Since the flip, the two run at nearly the same temperature. To mount the flipped GPU, I used two existing threaded holes near the bottom front of the case’s middle plate.
 
 The six additional fans bring in more cool air and help remove hot air from the front GPU. I used fan mounting brackets similar to [these](https://www.amazon.com/Computer-Mounting-Bracket-Support-Positioning/dp/B0HQWJQ9R2/) to create two clusters of three fans, reducing the number of cable ties needed to secure them to the side panels. I also added dust filters similar to [these](https://www.amazon.com/Filters-Magnetic-Washable-Durable-Tool-Free/dp/B0H2YHPM51/) to the top and side intake fans to reduce the amount of dust reaching the GPUs (and an [air purifier](https://www.iqair.com/products/air-purifiers/healthpro-plus?Model=XE) in my office helps keep dust levels even further down).
 
